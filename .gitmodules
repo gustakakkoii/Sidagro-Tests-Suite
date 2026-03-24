@@ -1,0 +1,6 @@
+[submodule "api-tests"]
+	path = api-tests
+	url = https://github.com/gustakakkoii/SidagroAPITest_treinamento
+[submodule "web-tests"]
+	path = web-tests
+	url = https://github.com/gustakakkoii/SidagroWebTest_treinamento
