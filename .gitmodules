@@ -4,3 +4,6 @@
 [submodule "web-tests"]
 	path = web-tests
 	url = https://github.com/gustakakkoii/SidagroWebTest_treinamento
+[submodule "zettalenium-tests"]
+	path = zettalenium-tests
+	url = https://github.com/gustakakkoii/Sidagro-Zettalenium-Tests
